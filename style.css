@@ -1,0 +1,1241 @@
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Body */
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f8f6f2;
+    color:#333;
+    line-height:1.6;
+}
+
+/* Navigation */
+
+nav{
+    background:#0f3d2e;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 60px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav h2{
+    color:#d4af37;
+    font-size:28px;
+    letter-spacing:2px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:30px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#d4af37;
+}
+
+/* Hero Section */
+
+.hero{
+    text-align:center;
+    padding:70px 20px;
+    background:white;
+}
+
+.hero img{
+    width:90%;
+    max-width:900px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+    margin-bottom:30px;
+}
+
+.hero h1{
+    font-size:60px;
+    color:#0f3d2e;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:22px;
+    color:#555;
+    margin-bottom:30px;
+}
+
+.hero button{
+    background:#d4af37;
+    color:white;
+    border:none;
+    padding:15px 40px;
+    font-size:18px;
+    border-radius:40px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.hero button:hover{
+    background:#b68d1f;
+}
+/* Our Story */
+
+#story{
+
+    background:#ffffff;
+    padding:80px 20px;
+    text-align:center;
+
+}
+
+#story h2{
+
+    font-size:40px;
+    color:#0f3d2e;
+    margin-bottom:25px;
+
+}
+
+#story p{
+
+    max-width:900px;
+    margin:auto;
+    font-size:20px;
+    line-height:2;
+    color:#555;
+
+}
+/* Father Section */
+
+#father{
+
+    background:#f8f6f2;
+    padding:80px 20px;
+    text-align:center;
+
+}
+
+#father h2{
+
+    font-size:38px;
+    color:#0f3d2e;
+    margin-bottom:25px;
+
+}
+
+#father img{
+
+    width:320px;
+    max-width:90%;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+    margin-bottom:30px;
+
+}
+
+#father p{
+
+    max-width:850px;
+    margin:auto;
+    font-size:19px;
+    line-height:2;
+    color:#555;
+
+}
+/* Children */
+
+#children{
+
+    background:#f8f6f2;
+    padding:80px 20px;
+    text-align:center;
+
+}
+
+#children h2{
+
+    color:#0f3d2e;
+    font-size:38px;
+    margin-bottom:25px;
+
+}
+
+#children img{
+
+    width:320px;
+    max-width:90%;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+    margin-bottom:30px;
+
+}
+
+#children p{
+
+    max-width:850px;
+    margin:auto;
+    font-size:19px;
+    line-height:2;
+    color:#555;
+
+}
+/* Gallery */
+
+#gallery{
+
+    background:white;
+    padding:80px 30px;
+
+}
+
+#gallery h2{
+
+    text-align:center;
+    color:#0f3d2e;
+    font-size:40px;
+    margin-bottom:50px;
+
+}
+
+.gallery-container{
+
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:35px;
+
+}
+
+.gallery-card{
+
+    width:320px;
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+    transition:.4s;
+
+}
+
+.gallery-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.gallery-card img{
+
+    width:100%;
+    height:320px;
+    object-fit:cover;
+
+}
+
+.gallery-card h3{
+
+    color:#0f3d2e;
+    padding:20px 20px 10px;
+
+}
+
+.gallery-card p{
+
+    padding:0 20px 25px;
+    color:#555;
+    line-height:1.8;
+
+}
+.children-intro{
+
+    max-width:900px;
+    margin:0 auto 50px;
+    text-align:center;
+    font-size:20px;
+    color:#555;
+    line-height:1.8;
+
+}
+/* Family Tree */
+
+#family-tree{
+
+    background:#f8f6f2;
+    padding:80px 20px;
+    text-align:center;
+
+}
+
+
+#family-tree h2{
+
+    font-size:40px;
+    color:#0f3d2e;
+    margin-bottom:20px;
+
+}
+
+
+.tree-intro{
+
+    max-width:800px;
+    margin:auto;
+    font-size:20px;
+    color:#555;
+    margin-bottom:50px;
+
+}
+
+
+.tree{
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+}
+
+
+.parent-box{
+
+    background:white;
+    padding:25px;
+    width:250px;
+    border-radius:20px;
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+    margin:10px;
+
+}
+
+
+.parent-box h3{
+
+    color:#0f3d2e;
+
+}
+
+
+.heart{
+
+    font-size:35px;
+}
+
+
+.line{
+
+    width:3px;
+    height:50px;
+    background:#d4af37;
+}
+
+
+.children-tree{
+
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+
+}
+
+
+.child-box{
+
+    background:white;
+    padding:20px;
+    width:220px;
+    border-radius:20px;
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+
+}
+
+
+.child-box h3{
+
+    color:#0f3d2e;
+
+}
+/* Gallery Introduction */
+
+.gallery-intro{
+
+    max-width:850px;
+    margin:0 auto 50px;
+    text-align:center;
+    font-size:20px;
+    color:#555;
+    line-height:1.8;
+
+}
+/* Footer */
+
+footer{
+
+    background:#0f3d2e;
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+
+}
+
+
+footer h2{
+
+    color:#d4af37;
+    font-size:35px;
+    margin-bottom:20px;
+
+}
+
+
+footer p{
+
+    font-size:18px;
+    margin:10px;
+
+}
+
+/* Mobile Design */
+
+@media screen and (max-width:768px){
+    .hero{
+
+    .gallery-card:hover{
+
+    transform:none;
+
+}
+
+
+.gallery-card img{
+
+    height:280px;
+
+}
+}
+
+
+.hero-content h1{
+
+    font-size:40px;
+
+}
+
+
+.hero img{
+
+    width:90%;
+
+}
+
+
+    nav{
+
+        flex-direction:column;
+        text-align:center;
+
+    }
+
+
+    nav ul{
+
+        flex-direction:column;
+        padding:0;
+
+    }
+
+
+    nav ul li{
+
+        margin:10px 0;
+
+    }
+
+
+    .hero h1{
+
+        font-size:35px;
+
+    }
+
+
+    .hero p{
+
+        font-size:17px;
+        padding:0 20px;
+
+    }
+
+
+    .hero img{
+
+        width:90%;
+        height:auto;
+
+    }
+
+
+    .gallery-container{
+
+        flex-direction:column;
+        align-items:center;
+
+    }
+
+
+    .gallery-card{
+
+        width:90%;
+
+    }
+
+
+    .gallery-card img{
+
+        height:280px;
+
+    }
+
+
+    #family-tree h2,
+    #gallery h2,
+    #children h2{
+
+        font-size:30px;
+
+    }
+
+
+    .children-intro,
+    .gallery-intro,
+    .tree-intro{
+
+        font-size:17px;
+        padding:0 15px;
+
+    }
+
+
+    .children-tree{
+
+        flex-direction:column;
+        align-items:center;
+
+    }
+
+
+    .child-box,
+    .parent-box{
+
+        width:80%;
+
+    }
+
+
+    footer h2{
+
+        font-size:28px;
+
+    }
+
+
+}
+/* Scroll Animation */
+
+.fade-in{
+
+    opacity:0;
+    transform:translateY(40px);
+    transition:all 1s ease;
+
+}
+
+
+.fade-in.show{
+
+    opacity:1;
+    transform:translateY(0);
+
+}
+/* Back To Top Button */
+
+#topBtn{
+
+    position:fixed;
+    bottom:30px;
+    right:30px;
+
+    background:#d4af37;
+    color:white;
+
+    border:none;
+    width:50px;
+    height:50px;
+
+    border-radius:50%;
+
+    font-size:25px;
+
+    cursor:pointer;
+
+    display:none;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.3);
+
+}
+
+
+#topBtn:hover{
+
+    background:#0f3d2e;
+
+}
+/* Photo Lightbox */
+
+#lightbox{
+
+    display:none;
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,0.8);
+
+    justify-content:center;
+    align-items:center;
+
+    z-index:2000;
+
+}
+
+
+#lightbox img{
+
+    max-width:90%;
+    max-height:90%;
+
+    border-radius:20px;
+
+}
+
+
+#close{
+
+    position:absolute;
+
+    top:30px;
+    right:50px;
+
+    color:white;
+
+    font-size:50px;
+
+    cursor:pointer;
+
+}
+/* Hero Improvement */
+
+.hero h1{
+
+    font-size:65px;
+    letter-spacing:3px;
+    color:#0f3d2e;
+
+}
+
+
+.hero h2{
+
+    font-size:30px;
+    color:#d4af37;
+    margin-bottom:25px;
+
+}
+
+
+.hero p{
+
+    max-width:900px;
+    margin:25px auto;
+    font-size:22px;
+
+}
+/* Family Message */
+
+#message{
+
+    background:#0f3d2e;
+    color:white;
+
+    text-align:center;
+
+    padding:80px 20px;
+
+}
+
+
+#message h2{
+
+    color:#d4af37;
+
+    font-size:40px;
+
+    margin-bottom:30px;
+
+}
+
+
+#message p{
+
+    max-width:900px;
+
+    margin:auto;
+
+    font-size:20px;
+
+    line-height:2;
+
+}
+/* Welcome Screen */
+
+#welcome{
+
+    position:fixed;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:#0f3d2e;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    z-index:5000;
+
+    transition:opacity 1s ease;
+
+}
+
+.welcome-box{
+
+    text-align:center;
+    color:white;
+
+}
+
+.welcome-box h1{
+
+    font-size:65px;
+    color:#d4af37;
+
+}
+
+.welcome-box h2{
+
+    margin:20px 0;
+
+    font-size:35px;
+
+}
+
+.welcome-box p{
+
+    font-size:22px;
+
+}
+/* 3D Text Logo */
+
+.logo-text{
+
+    font-size:35px;
+    font-weight:900;
+    letter-spacing:4px;
+
+    color:#d4af37;
+
+    text-shadow:
+
+    2px 2px 0 #8a6a13,
+    4px 4px 0 #6b5010,
+    6px 6px 12px rgba(0,0,0,0.5);
+
+    transform:perspective(500px) rotateX(10deg);
+
+}
+/* Premium Hero Design */
+
+.hero{
+
+    min-height:90vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:50px;
+
+    padding:80px;
+
+    background:
+
+    linear-gradient(
+    rgba(15,61,46,0.9),
+    rgba(15,61,46,0.9)
+    ),
+    url("images/family.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    color:white;
+
+}
+
+
+.hero-content{
+
+    max-width:600px;
+
+}
+
+
+.hero-content h1{
+
+    font-size:70px;
+
+    color:#d4af37;
+
+    letter-spacing:5px;
+
+    text-shadow:
+
+    3px 3px 5px black;
+
+}
+
+
+.hero-content h2{
+
+    font-size:35px;
+
+    margin:20px 0;
+
+}
+
+
+.hero-content p{
+
+    font-size:22px;
+
+    line-height:1.8;
+
+}
+
+
+.hero img{
+
+    width:420px;
+
+    border-radius:25px;
+
+    box-shadow:
+    0 15px 30px rgba(0,0,0,0.5);
+
+}
+/* Beautiful Family Tree */
+
+
+#family-tree{
+
+    text-align:center;
+    padding:90px 20px;
+    background:white;
+
+}
+
+
+.tree-icon{
+
+    font-size:80px;
+    margin:30px;
+
+}
+
+
+.parents-tree{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:30px;
+
+}
+
+
+.person-card{
+
+    background:#f8f6f2;
+
+    width:240px;
+
+    padding:25px;
+
+    border-radius:25px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.15);
+
+    transition:.3s;
+
+}
+
+
+.person-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+.person-card h3{
+
+    color:#0f3d2e;
+
+}
+
+
+.person-card p{
+
+    color:#d4af37;
+
+    font-weight:bold;
+
+}
+
+
+.love{
+
+    font-size:40px;
+
+}
+
+
+.branch-line{
+
+    width:5px;
+
+    height:60px;
+
+    background:#d4af37;
+
+    margin:30px auto;
+
+}
+
+
+.children-tree{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:25px;
+
+}
+/* Premium Gallery Design */
+
+
+#gallery{
+
+    background:#f8f6f2;
+
+}
+
+
+.gallery-card{
+
+    background:white;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    box-shadow:
+    0 15px 30px rgba(0,0,0,0.15);
+
+    transition:.4s;
+
+}
+
+
+.gallery-card:hover{
+
+    transform:scale(1.05);
+
+}
+
+
+.gallery-card img{
+
+    width:100%;
+
+    height:350px;
+
+    object-fit:cover;
+
+}
+
+
+
+.photo-text{
+
+    padding:25px;
+
+    text-align:center;
+
+}
+
+
+.photo-text h3{
+
+    color:#0f3d2e;
+
+    font-size:25px;
+
+    margin-bottom:15px;
+
+}
+
+
+.photo-text p{
+
+    color:#555;
+
+    line-height:1.8;
+
+}
+/* Family Message Design */
+
+
+#message{
+
+    background:
+
+    linear-gradient(
+    rgba(15,61,46,0.95),
+    rgba(15,61,46,0.95)
+    ),
+    url("images/family.jpg");
+
+
+    background-size:cover;
+
+    background-position:center;
+
+    padding:100px 20px;
+
+    color:white;
+
+    text-align:center;
+
+}
+
+
+
+.message-box{
+
+    max-width:900px;
+
+    margin:auto;
+
+    background:rgba(255,255,255,0.1);
+
+    padding:50px;
+
+    border-radius:30px;
+
+    backdrop-filter:blur(5px);
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,0.3);
+
+}
+
+
+
+.message-box h2{
+
+    color:#d4af37;
+
+    font-size:42px;
+
+    margin-bottom:30px;
+
+}
+
+
+
+.message-box p{
+
+    font-size:20px;
+
+    line-height:2;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.message-box h3{
+
+    margin-top:35px;
+
+    color:#d4af37;
+
+    font-size:25px;
+
+}
+/* Premium Footer */
+
+
+footer{
+
+    background:#0f3d2e;
+
+    color:white;
+
+    text-align:center;
+
+    padding:70px 20px;
+
+    position:relative;
+
+}
+
+
+
+footer h2{
+
+    color:#d4af37;
+
+    font-size:45px;
+
+    letter-spacing:4px;
+
+    text-shadow:
+
+    3px 3px 5px black;
+
+}
+
+
+
+footer p{
+
+    font-size:18px;
+
+    margin:15px auto;
+
+    max-width:700px;
+
+}
+
+
+
+.footer-quote{
+
+    color:#d4af37;
+
+    font-style:italic;
+
+    font-size:22px;
+
+}
+
+
+
+.footer-line{
+
+    width:100px;
+
+    height:3px;
+
+    background:#d4af37;
+
+    margin:30px auto;
+
+}
+
+
+
+.copyright{
+
+    font-size:15px;
+
+    opacity:.8;
+
+}
+/* Button Animation */
+
+.hero button{
+
+    animation:pulse 2s infinite;
+
+}
+
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+
+    50%{
+
+        transform:scale(1.05);
+
+    }
+
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
